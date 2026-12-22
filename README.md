@@ -62,3 +62,4 @@ Start at 4:1 with Attack at 30 ms and Release at 0.1 s, Auto Makeup on, Mix at 1
 Waves and SSL are trademarks of their respective owners and are used here only to identify the product. Features and behavior of the plugin can differ between versions, so check the official Waves page for the current release details.
 
 <!-- m:80b8a55b6a -->
+
